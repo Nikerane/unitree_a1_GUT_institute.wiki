@@ -2,7 +2,7 @@ Welcome to the unitree_a1_GUT_institute wiki!
 
 # Setting Up Internet Access on Raspberry Pi via Jetson
 
-This guide explains the steps to share the Jetson's internet connection (via `usb1`) with the Raspberry Pi (`192.168.123.161`) connected over `eth0`.
+This guide explains the steps to share the Jetson's internet connection (via `usb1`) with the ATOM_UP_PC(`192.168.123.161`) connected over `eth0`.
 
 ## 1. Enable Internet on Jetson
 1. Confirm the Jetson's internet access:
@@ -48,7 +48,7 @@ This guide explains the steps to share the Jetson's internet connection (via `us
    sudo apt-get install iptables-persistent
    ```
 
-## 4. Configure the Raspberry Pi
+## 4. Configure the ATOM_UP_PC
 1. Set the Jetson (`192.168.123.12`) as the default gateway:
    ```bash
    sudo route add default gw 192.168.123.12
@@ -70,7 +70,7 @@ This guide explains the steps to share the Jetson's internet connection (via `us
    ping google.com
    ```
 
-## 5. Persist Raspberry Pi Configuration
+## 5. Persist ATOM_UP_PC Configuration
 To ensure the settings persist after a reboot:
 
 1. Edit `/etc/dhcpcd.conf`:
@@ -91,18 +91,18 @@ To ensure the settings persist after a reboot:
    ```
 
 ## Final Verification
-1. From the Raspberry Pi, test internet access:
+1. From the ATOM_UP_PC, test internet access:
    ```bash
    ping 8.8.8.8
    ping google.com
    ```
 
-2. Confirm bidirectional communication between the Raspberry Pi and Jetson:
-   - Ping the Raspberry Pi from the Jetson:
+2. Confirm bidirectional communication between the ATOM_UP_PC and Jetson:
+   - Ping the ATOM_UP_PC from the Jetson:
      ```bash
      ping 192.168.123.161
      ```
-   - Ping the Jetson from the Raspberry Pi:
+   - Ping the Jetson from the ATOM_UP_PC:
      ```bash
      ping 192.168.123.12
      
